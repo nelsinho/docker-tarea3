@@ -11,7 +11,9 @@
 - Repositorio en GitHub
 - Aplicación FastAPI con Dockerfile configurado
 - Imagenes de FastAPI
-  
+
+  <img width="920" height="480" alt="image" src="https://github.com/user-attachments/assets/5782f6f3-0fae-4a9e-a3e6-594ef6eaf7a6" />
+
 
 ## ⚙️ Configuración
 
@@ -26,6 +28,7 @@ DOCKERHUB_USERNAME: tu_usuario_dockerhub
 DOCKERHUB_TOKEN: tu_token_dockerhub
 ```
 
+<img width="1120" height="766" alt="image" src="https://github.com/user-attachments/assets/dfb22159-c1b3-49df-a276-3f2e5ccbfb1f" />
 
 
 ### 2. Crear GitHub Action
@@ -44,7 +47,7 @@ name: Build and Analyze Docker Image
 
 on:
   push:
-    branches: [ "master" ]
+    branches: [ "main" ]
 
 env:
   IMAGE_NAME: 
@@ -112,15 +115,17 @@ Después de cada ejecución del workflow:
 3. En la sección **Artifacts**, encontrarás el reporte `docker-scout-report`
 4. Descarga el archivo JSON para ver el análisis detallado de vulnerabilidades
 
+<img width="684" height="196" alt="image" src="https://github.com/user-attachments/assets/3aba36d1-1579-4fed-8352-0a376dca3063" />
 
 
 ### Imágenes en Docker Hub
 
 Las imágenes construidas se subirán automáticamente a Docker Hub con el tag:
 ```
-
+17188/scout
 ```
 
+<img width="1306" height="470" alt="image" src="https://github.com/user-attachments/assets/0bd8b352-7657-4161-9844-0988fd6a4207" />
 
 
 ## 🔍 Qué hace cada paso
