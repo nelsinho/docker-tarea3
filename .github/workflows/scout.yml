@@ -2,7 +2,7 @@ name: Build and Analyze Docker Image
 
 on:
   push:
-    branches: [ "master" ]
+    branches: [ "main" ]
 
 env:
   IMAGE_NAME: 17188/scout
